@@ -16,7 +16,7 @@ class Main{
     }
 }
 
-3.GET FLOAT FROM USER
+3.GET FLOAT FROM USER AND PRINT IT
 import java.util.*;
 class Main {
 	public static void main (String[] args) {
@@ -26,7 +26,7 @@ class Main {
 	}
 }
 
-4.FLOAT USING FORMAT SPECIFIER
+4.PRINT 2 DIGIT IN FLOAT USING FORMAT SPECIFIER
 import java.util.*;
 class Main {
 	public static void main (String[] args) {
@@ -36,6 +36,14 @@ class Main {
 	}
 }
 
-5.
+5.GET CHARACTER FROM USER AND PRINT IT
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		char a=sc.next().charAt(0);
+		System.out.print(a);
+	}
+}
 
 
