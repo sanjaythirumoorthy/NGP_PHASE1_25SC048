@@ -16,7 +16,7 @@ class Main{
     }
 }
 
-3.
+3.GET FLOAT FROM USER
 import java.util.*;
 class Main {
 	public static void main (String[] args) {
@@ -26,6 +26,16 @@ class Main {
 	}
 }
 
-4.
+4.FLOAT USING FORMAT SPECIFIER
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		float a=sc.nextFloat();
+		System.out.printf("%.2f",a);
+	}
+}
+
+5.
 
 
