@@ -46,4 +46,21 @@ class Main {
 	}
 }
 
+6.CHECK GIVEN NUMBER EQUALS TO ZERO
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		if(a==0){
+		  System.out.print("Equal");  
+		}
+		else{
+		    System.out.print("Not Equal"); 
+		}
+	}
+}
+
+7.
+
 
