@@ -95,5 +95,21 @@ class Main {
 	}
 }
 
-9.
+9.TO CHECK DIVISIBLE BY 3 AND PRINT REMAINDER IF NOT
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		if(a%3!=0){
+		    int rem=a%3;
+		  System.out.print("NOT DIVISIBLE BY 3 AND REMAINDER IS "+rem);  
+		}
+		else{
+		    System.out.print("DIVISIBLE BY 3");
+		}
+	}
+}
+
+10.
 
