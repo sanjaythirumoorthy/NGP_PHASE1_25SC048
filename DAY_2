@@ -141,6 +141,29 @@ class Main {
 	}
 }
 
-12.
+12.EB BILL CALCULATOR
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		if(a<=100 ) {
+			System.out.print(a*10);
+		}
+		else if(a>100 && a<=200) {
+			System.out.println((100*10)+((a-100)*15));
+
+		}
+		else if(a>200 && a<=300) {
+			System.out.println((100*10)+(100*15)+((a-200)*20));
+		}
+		else {
+			System.out.println((100*10)+(100*15)+(100*20)+((a-300)*25));
+		}
+	}
+}
+
+13.
+
 
 
