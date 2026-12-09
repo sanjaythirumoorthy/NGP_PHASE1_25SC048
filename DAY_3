@@ -1,0 +1,202 @@
+1.TO CHECK VALID RAILWAY TIME
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int h=sc.nextInt();
+		int m=sc.nextInt();
+		int s=sc.nextInt();
+		if((h>=0&&h<=23)&&(m>=0&&m<=59)&&(s>=0&&s<=59)) {
+			System.out.println("Valid Time");
+		}
+		else {
+			System.out.println("Invalid Time");
+		}
+	}
+}
+
+2.SWITCH CASE
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int h=sc.nextInt();
+		switch(h){
+		    case 1:
+		        System.out.println("CSE");
+		        break;
+		    case 2:
+		        System.out.println("EEE");
+		        break;
+		    case 3:
+		        System.out.println("CSBS");
+		        break;
+		    case 4:
+		        System.out.println("CS");
+		        break;
+		    case 5:
+		        System.out.println("AIML");
+		        break;
+		    default:
+		        System.out.println("INVALID INPUT");
+		}
+	}
+}
+
+3.CALCULATOR USING SWITCH STATEMENT
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int b=sc.nextInt();
+		char c=sc.next().charAt(0);
+		switch(c){
+		    case '+':
+		        System.out.println(a+b);
+		        break;
+		    case '-':
+		        System.out.println(a-b);
+		        break;
+		    case '*':
+		        System.out.println(a*b);
+		        break;
+		    case '/':
+		        System.out.println(a/b);
+		        break;
+		    case '%':
+		        System.out.println(a%b);
+		        break;
+		    default:
+		        System.out.println("INVALID INPUT");
+		}
+	}
+}
+
+4.PRINTING NUMBERS FROM START INDEX TO STOP INDEX FROM USER
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int b=sc.nextInt();
+		for(int i=a;i<b;i++){
+		    System.out.print(i+" ");
+		}
+	}
+}
+
+5.FACTORS OF A NUMBER
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		for(int i=1; i<=a/2; i++) {
+			if(a%i==0) {
+				System.out.print(i+" ");
+			}
+		}
+		System.out.print(a);
+	}
+}
+
+6.FACTOR OF A NUMBER
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int fact=1;
+		for(int i=1; i<=a; i++) {
+			fact=fact*i;
+		}
+		System.out.print(fact);
+	}
+}
+
+7.MULTIPLICATION TABLE
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int b=sc.nextInt();
+		for(int i=1; i<=a; i++) {
+			System.out.println(i+" * "+b+" = "+(i*b));
+		}
+	}
+}
+
+8.COUNT NUMBER OF DIGITS
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int count=0;
+		while(a!=0) {
+		    a=a/10;
+			count+=1;
+		}
+		System.out.print(count);
+	}
+}
+
+9.SUM OF DIGITS
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int sum=0;
+		while(a!=0) {
+		    int d=a%10;
+		    sum+=d;
+		    a=a/10;
+		}
+		System.out.print(sum);
+	}
+}
+
+10.REVERSING A NUMBER
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int rev=0;
+		while(a!=0) {
+			int d=a%10;
+			rev=rev*10+d;
+			a=a/10;
+		}
+		System.out.print(rev);
+	}
+}
+
+11.OCCURENCE OF A SPECIFIC NUMBER
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		int b=sc.nextInt();
+		int count=0;
+		int rev=0;
+		while(a!=0) {
+			int d=a%10;
+			if(d==b){
+			    count+=1;
+			}
+			a=a/10;
+		}
+		System.out.print(count);
+	}
+}
+
+12.
+
+
+
+
