@@ -1,4 +1,4 @@
-1.MISSING NUMBER(LEETCODE)
+1.MISSING NUMBER(LEETCODE - 268)
 input=5
 output:
 1 4 3 5
@@ -19,4 +19,99 @@ class Main{
     }
 }
 
-2.
+2.SINGLE NUMBER(LEETCODE - 136)
+class Solution {
+    public int singleNumber(int[] nums) {
+            int n=nums.length;
+            int ans=0;
+            for(int i=0;i<n;i++) ans=ans^nums[i];
+            return ans;
+    }
+}
+
+3.RUNNING SUM OF 1-D ARRAY(LC-1480)
+class Solution {
+    public int[] runningSum(int[] nums) {
+       for(int i=1;i<nums.length;i++){
+        nums[i]=nums[i]+nums[i-1];
+       }
+       return nums;
+    }
+}
+
+4.Best Time to Buy and Sell Stock(LC - 121)
+class Solution {
+    public int maxProfit(int[] arr) {
+        int n=arr.length;
+        int cp=Integer.MAX_VALUE;
+        int profit=0,maxprofit=0;
+        for(int i=0;i<n;i++){
+            if(arr[i]<cp) cp=arr[i];
+            else profit=arr[i]-cp;
+            if(profit>maxprofit) maxprofit=profit;
+        }
+        return maxprofit;
+    }
+}
+
+5.Remove Duplicates from Sorted Array(LC-26)
+class Solution {
+    public int removeDuplicates(int[] nums) {
+        int n=nums.length;
+        int count=1;
+        for(int i=1;i<n;i++){
+            if(nums[i]>nums[i-1]) {
+                nums[count]=nums[i];
+                count++;
+            }
+        }
+        return count;
+    }
+}
+
+2D ARRAY:
+
+6.PRINTING DIAGONAL ELEMENT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+        int arr[][] = new int [n][m];
+        for (int i =0;i<n ;i++ ){
+            for(int j=0;j<n;j++){
+            arr[i][j] = sc.nextInt(); 
+            }
+        }
+        for (int i =0;i<n ;i++){
+                System.out.print(arr[i][i]+" ");
+        }
+        System.out.println();
+        for (int i =0;i<n ;i++){
+                System.out.print(arr[i][n-1-i]+" ");
+        }
+    }
+}
+
+7.INVERSING 2D ARRAY
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+        int arr[][] = new int [n][m];
+        for (int i =0;i<n ;i++ ){
+            for(int j=0;j<n;j++){
+            arr[i][j] = sc.nextInt(); 
+            }
+        }
+        for (int i =0;i<n ;i++,System.out.println()){
+                for(int j=0;j<n;j++){
+                    System.out.print(arr[j][i]+" ");
+                }
+        }
+    }
+}
+
