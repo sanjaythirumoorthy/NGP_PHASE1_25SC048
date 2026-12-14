@@ -88,4 +88,88 @@ class Main {
 	}
 }
 
-7.
+7.REVERSE THE STRING:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        System.out.println("Hello world");
+        Scanner sc = new Scanner(System.in);
+        String rev =" ";
+        String h = sc.nextLine();
+        for(char ch:h.toCharArray()){
+            rev = ch+rev;
+        }
+        System.out.println("The reverse of the given string is " +rev);
+    }
+}
+OUTPUT:
+Hello world
+TOPIC
+The reverse of the given string is CIPOT 
+
+8.UNIQUE CHARACTERS:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int arr[] = new int[256];
+        String h = sc.nextLine();
+        for(char ch:h.toCharArray()){
+              arr[ch]++;
+        }
+        for(int i =0;i<256;i++) {
+            if(arr[i] == 1)
+            System.out.print((char)(i));
+        }
+    }
+}
+
+OUTPUT:
+BOTTLE
+BELO
+
+
+9.FREQUENCY OF ELEMENTS:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int arr[] = new int[256];
+        String h = sc.nextLine();
+        for(char ch:h.toCharArray()){
+              arr[ch]++;
+        }
+        for(int i =0;i<256;i++) {
+            if(arr[i] >= 1){
+            System.out.print((char)(i));
+            System.out.print(arr[i]);
+            }
+        }
+    }
+}
+
+OUTPUT:
+bBBBBoooYY
+B4Y2b1o3
+
+
+10.PALINDROME:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String h = sc.nextLine();
+        String rev = "",s = h;
+        for(char ch:h.toCharArray()){
+             rev = ch+rev;
+        }
+        if(rev.equals(h))
+        System.out.print("The given string is palindrome.");
+        else
+        System.out.print("The given string is not palindrome.");
+    }
+}
+OUTPUT:
+MADAM
+The given string is palindrome.
+13.
