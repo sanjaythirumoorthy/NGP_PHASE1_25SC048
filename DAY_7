@@ -1,0 +1,91 @@
+STRINGS:
+
+1.GET STRING FROM USER AND PRINT
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String  s = sc.nextLine();
+        System.out.print(s);
+	}
+}
+
+2.TO COUNT THE LENGTH WITHOUT INBUILT FUNCTION
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String  s = sc.nextLine();
+		int c=0;
+		for(char ch:s.toCharArray())
+		c++;
+        System.out.print(c);
+	}
+}
+
+3.COUNT NUMBER OF WORDS:
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String  s = sc.nextLine().trim();
+		int wordspace=0;
+		for(char ch:s.toCharArray()){
+		    if(ch==' ')
+		    wordspace++;
+		}
+        System.out.print("The no. words are :"+(wordspace+1));
+	}
+}
+
+4.COUNT NO. OF VOWELS:
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String  s = sc.nextLine().trim();
+		int vowels=0;
+		for(char ch:s.toCharArray()){
+		    if(ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U'||ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u')
+		    vowels++;
+		}
+        System.out.print("The no. vowels are :"+vowels);
+	}
+}
+
+5.CHANGE UPPERCASE TO LOWERCASE:
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String  s = sc.nextLine();
+		for(char ch:s.toCharArray()){
+		    ch=(char)(ch+32);
+		    System.out.print(ch);
+		}
+	}
+}
+
+6.TOGGLE THE STRING:
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String  s = sc.nextLine();
+		for(char ch:s.toCharArray()){
+		    if(ch<=90&&ch>=65){
+		        ch=(char)(ch+32);
+		        System.out.print(ch);
+		    }
+		    else if(ch<=122&&ch>=95){
+		        ch=(char)(ch-32);
+		        System.out.print(ch);
+		    }
+		    else{
+		        System.out.print(ch);
+		    }
+		}
+	}
+}
+
+7.
