@@ -106,4 +106,87 @@ class Main
     }
 }
 
-6.
+TYPES OF METHODS:
+1.METHOD WITH NO ARGUMENT AND NO RETURN TYPE:
+syntax:
+return_type methodname(){//method definition
+    //set of statements
+}
+public static void main (String[] args) {
+    methodname();//method calling
+}
+
+2.METHOD WITH ARGUMENT AND NO RETURN TYPE:
+syntax:
+return_type methodname(datatype variablename){//method definition
+    //set of statements
+}
+public static void main (String[] args) {
+    methodname(parameters);//method calling
+}
+
+3.METHOD WITH NO ARGUMENT AND RETURN TYPE:
+syntax:
+return_type methodname(){//method definition
+    //set of statements
+    return variablename;
+}
+public static void main (String[] args) {
+    datatype variablename=methodname();//method calling
+}
+
+4.METHOD WITH ARGUMENT AND RETURN TYPE:
+syntax:
+return_type methodname(datatype variablename){//method definition
+    //set of statements
+    return variablename;
+}
+public static void main (String[] args) {
+    datatype variablename=methodname(parameters);//method calling
+}
+
+-----------------------------------------------------------------------------------------------------------------------------
+1.TO CHECK PERFECT SQUARE(TYPE 1):
+import java.util.*;
+class Main{
+    void ps(){
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int x=0;
+        for(int i=0;i<=n/2;i++){
+            if(i*i==n){
+                x=1;
+                System.out.print("Perfect Square");
+                break;
+            }
+        }
+        if(x==0) System.out.print("Not Perfect Square");
+    }
+    public static void main (String[] args) {
+        Main obj=new Main();
+        obj.ps();
+    }
+}
+
+2.TO CHECK PERFECT CUBE:
+import java.util.*;
+class Main{
+    void ps(int n){
+        int x=0;
+        for(int i=0;i<=n/2;i++){
+            if(i*i*i==n){
+                x=1;
+                System.out.print("Perfect cube");
+                break;
+            }
+        }
+        if(x==0) System.out.print("Not Perfect cube");
+    }
+    public static void main (String[] args) {
+        Main obj=new Main();
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        obj.ps(n);
+    }
+}
+
