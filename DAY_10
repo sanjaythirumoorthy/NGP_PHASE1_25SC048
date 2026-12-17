@@ -1,0 +1,30 @@
+INHERITANCE:
+TYPES:
+1.SINGLE
+2.MULTILEVEL
+3.HIERARCHICAL
+4.MULTIPLE
+5.HYBRID
+
+1.SINGLE INHERITANCE:
+import java.util.*;
+class grandfather{
+    void gen1(){
+        System.out.println("Gold");
+    }
+}
+class father extends grandfather{
+    void gen2(){
+        System.out.println("Silver");
+    }
+}
+class Main
+{
+    public static void main (String[] args) {
+        father obj=new father();
+        obj.gen1();
+        obj.gen2();
+    }
+}
+
+2.
