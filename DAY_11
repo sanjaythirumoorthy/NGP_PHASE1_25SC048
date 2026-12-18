@@ -183,4 +183,85 @@ class Main{
 }
 
 
+A software development company is developing a Shape Area Calculation System for an educational application.
+The application should calculate the area of different geometric shapes, including Circle, Rectangle, and Triangle.
+
+To ensure code reusability and achieve runtime polymorphism, the company decides to implement the application using Java 
+Object-Oriented Programming concepts.
+
+Develop a Java program by fulfilling the following requirements:
+
+1. Create a parent class named Shape with a constructor to initialize the application and a method named calculateArea().
+
+2. Create three child classes named Circle, Rectangle, and Triangle that inherit the Shape class.
+
+3. Implement method overriding by overriding the calculateArea() method in all three child classes using their respective 
+area formulas.
+
+4. Use parameterized constructors in the child classes to initialize the dimensions of each shape.
+
+5. Get the required dimensions (radius, length, breadth, base, and height) from the user using the Scanner class.
+
+6. Create objects for all three child classes and pass the user-entered values through their constructors.
+
+7. Invoke the overridden calculateArea() method using the respective objects to calculate and display the area of each shape.
+
+import java.util.*;
+
+class Shape {
+    void calculateArea(){
+        System.out.println("ARE OF THE SHAES:-");
+    }
+}
+class circle extends Shape {
+	Double r;
+	circle(Double r) {
+		this.r=r;
+	}
+	void calculateArea() {
+		System.out.println("Area of the circle: "+(3.14*r*r));
+	}
+}
+class triangle extends Shape {
+    int base;
+    int h;
+    triangle(int base, int h){
+        this.base=base;
+        this.h=h;
+    }
+	void calculateArea() {
+		System.out.println("Area of the triangle: "+(1*base*h/2));
+	}
+}
+class rectangle extends Shape {
+    int l;
+    int b;
+    rectangle(int l,int b){
+        this.l=l;
+        this.b=b;
+    }
+	void calculateArea() {
+		System.out.println("Area of the rectangle: "+(l*b));
+	}
+}
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		Double r=sc.nextDouble();
+				int b=sc.nextInt();
+				int h=sc.nextInt();
+				int l=sc.nextInt();
+				int base=sc.nextInt();
+		Shape s=new circle(r);
+		Shape t=new triangle(base,h);
+				Shape e=new rectangle(l,b);
+				s.calculateArea();
+				t.calculateArea();
+				e.calculateArea();
+	}
+
+}
+
+
 
