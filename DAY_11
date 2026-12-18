@@ -264,4 +264,119 @@ public class Main
 }
 
 
+--------------------------------------------------------------------------------------------------------------------------------
+ABSTRACTION:
+import java.util.*;
+
+abstract class Vehicle {
+    abstract void start();
+
+}
+
+class Car extends Vehicle {
+    void start() {
+        System.out.println("Car starts with push-button ignition.");
+    }
+}
+
+class Bike extends Vehicle {
+    void start() {
+        System.out.println("Bike starts with self-start or kick.");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter vehicle (car/bike): ");
+        String choice = sc.next().toLowerCase();
+
+        Vehicle v; // Abstract superclass reference
+        if (choice.equals("car")) {
+            v = new Car();
+        } else {
+            v = new Bike();
+        }
+
+        v.start();
+    }
+}
+
+---------------------------------------------------------------------------------------------------------------------------------
+INTERFACE:
+import java.util.*;
+
+interface camera{
+    void photo();
+
+}
+
+interface music{
+    void playsong();
+}
+class video implements camera,music{
+    public void photo(){
+        System.out.println("photo");
+    }
+    public void playsong(){
+        System.out.println("songs");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        video obj=new video();
+        obj.photo();
+        obj.playsong();
+    }
+}
+
+----------------------------------------------------------------------------------------------------------------------------------
+An online shopping application supports different payment methods such as Google Pay and Credit Card.
+
+The application wants to implement a common interface called Payment to process different payment methods.
+
+Requirements:
+1. Create an interface Payment.
+2. Declare an abstract method pay(double amount).
+3. Create two classes GooglePay and CreditCard that implement the interface.
+4. Override the pay() method in both classes.
+5. Get the payment amount and payment choice from the user.
+6. Display the payment details.
+
+import java.util.*;
+
+interface payment {
+    void pay(double amount);
+}
+
+class Googlepay implements payment {
+    public void pay(double amount) {
+        System.out.println("Amount to be paid by google pay " + amount);
+    }
+}
+
+class creditcard implements payment {
+    public void pay(double amount) {
+        System.out.println("Amount to be paid by credit card " + amount);
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc= new Scanner (System.in);
+        double n=sc.nextDouble();
+        String s=sc.next();
+        if(s.equals("Googlepay")){
+            Googlepay g= new Googlepay();
+            g.pay(n);
+        }
+        else{
+            creditcard c=new creditcard();
+            c.pay(n);
+        }
+}
+}
+
+-------------------------------------------------------------------------------------------------------------------------------
+
 
