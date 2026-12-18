@@ -1,0 +1,186 @@
+POLYMORPHISM:
+"one-thing ,many forms".the same call behaves differently depending on the situation.
+
+TYPES:
+ 1.COMPILE TIME( METHOD OVERLOADING)
+ 2.RUN TIME (METHOD OVERRIDING)
+
+1.METHOD OVERLOADING:
+Method overloading is a programming feature (a form of compile-time polymorphism) that lets you define multiple methods with the 
+same name in the same scope, as long as their parameter lists differ.
+
+A)DIFFERENT NUMBER OF PARAMETER:
+import java.util.*;
+
+class Main{
+    void add(int a,int b){
+        System.out.println(a+b);
+    }
+    void add(int a,int b, int c){
+        System.out.println(a+b+c);
+    }
+    public static void main (String[] args) {
+        Main o=new Main();
+        o.add(2,5);
+        o.add(2,5,8);
+    }
+}
+
+B)DIFFERENT TYPES OF PARAMETER:
+import java.util.*;
+
+class Main{
+    void add(int a,int b){
+        System.out.println(a+b);
+    }
+    void add(int a,float b){
+        System.out.println(a+b);
+    }
+    public static void main (String[] args) {
+        Main o=new Main();
+        o.add(2,5);
+        o.add(2,7.000f);
+    }
+}
+
+C)DIFFERENT ORDER OF PARAMETER:
+import java.util.*;
+
+class Main{
+    void add(float a,int b){
+        System.out.println(a+b);
+    }
+    void add(int a,float b){
+        System.out.println(a+b);
+    }
+    public static void main (String[] args) {
+        Main o=new Main();
+        o.add(2.00f,5);
+        o.add(2,7.000f);
+    }
+}
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+1.You are asked to develop a Java application using the concept of Method Overloading.
+
+Create a class named Student with the following details:
+
+Student Information:
+- Student Name
+- Register Number
+- Subject Marks
+Requirements
+1. Create a class named Student.
+2. Declare the following instance variables:
+   - String studentName
+   - int registerNumber
+3. Create a constructor to initialize the student name and register number using user input.
+4. Create three overloaded methods with the same method name calculateTotal().
+Method	Description
+calculateTotal(int m1, int m2)	Calculate total of 2 subjects
+calculateTotal(int m1, int m2, int m3)	Calculate total of 3 subjects
+calculateTotal(int m1, int m2, int m3, int m4)	Calculate total of 4 subjects
+5. Get the number of subjects from the user.
+6. Based on the number of subjects, call the appropriate overloaded method.
+7. Display the student details and total marks.
+
+import java.util.*;
+class Student{
+    String studentName;
+    int registerNumber;
+    Student(String studentName,int registerNumber){
+        this.studentName=studentName;
+        this.registerNumber=registerNumber;
+    }
+    void calculateTotal(int m1,int m2){
+        System.out.println("Name: "+studentName+" Reg no: "+registerNumber+" Total Marks: "+(m1+m2));
+    }
+    void calculateTotal(int m1,int m2,int m3){
+        System.out.println("Name: "+studentName+" Reg no: "+registerNumber+" Total Marks: "+(m1+m2+m3));
+    }
+    void calculateTotal(int m1,int m2,int m3,int m4){
+        System.out.println("Name: "+studentName+" Reg no: "+registerNumber+" Total Marks: "+(m1+m2+m3+m4));
+    }
+    
+}
+
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter Reg no.:");
+        int reg=sc.nextInt();
+        sc.nextLine();
+        System.out.println("Enter Name");
+        String name=sc.nextLine();
+        System.out.println("Enter number of Subject:");
+        int n=sc.nextInt();
+        Student o=new Student(name,reg);
+        int m1,m2,m3,m4;
+        switch(n){
+            case 2:
+                System.out.println("Enter Mark1: ");
+                m1=sc.nextInt();
+                System.out.println("Enter Mark2: ");
+                m2=sc.nextInt();
+                o.calculateTotal(m1,m2);
+                break;
+            case 3:
+                System.out.println("Enter Mark1: ");
+                m1=sc.nextInt();
+                System.out.println("Enter Mark2: ");
+                m2=sc.nextInt();
+                System.out.println("Enter Mark3: ");
+                m3=sc.nextInt();
+                o.calculateTotal(m1,m2,m3);
+                break;
+            case 4:
+                System.out.println("Enter Mark1: ");
+                m1=sc.nextInt();
+                System.out.println("Enter Mark2: ");
+                m2=sc.nextInt();
+                System.out.println("Enter Mark3: ");
+                m3=sc.nextInt();
+                System.out.println("Enter Mark4: ");
+                m4=sc.nextInt();
+                o.calculateTotal(m1,m2,m3,m4);
+                break;
+            default :
+                System.out.println("Inavalid Input");
+        }
+    }
+}
+
+---------------------------------------------------------------------------------------------------------------------------------------
+METHOD OVERRIDING:
+Method overriding in Java occurs when a subclass provides its own specific implementation for a method that is already defined in 
+its parent class.
+
+1.import java.util.*;
+class payment{
+    void pay(){
+        System.out.println("Payment should be processed by bank");
+    }
+}
+class gpay extends payment{
+    void pay(){
+        System.out.println("Pin is required");
+    }
+}
+class creditcard extends payment{
+    void pay(){
+        System.out.println("Number and expiry date is required");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        payment o=new gpay();
+        o.pay();
+        payment b=new creditcard();
+        b.pay();
+    }
+}
+
+
+
