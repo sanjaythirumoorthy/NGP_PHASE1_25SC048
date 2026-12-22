@@ -576,3 +576,122 @@ O/P:
 [34, 42]
 [42, 34]
 [10]
+
+-------------------------------------------------------------------------------------------------------------------------------
+
+QUEUE:
+
+1. add()
+Inserts an element into the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+
+2. offer()
+Inserts an element into the queue. Returns true if the insertion is successful.
+Queue<Integer> q = new LinkedList<>();
+q.offer(10);
+q.offer(20);
+q.offer(30);
+
+3. remove()
+Removes and returns the first element from the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.remove();
+
+4. poll()
+Removes and returns the first element. Returns null if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.poll();
+
+5. element()
+Returns the first element without removing it. Throws an exception if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.element();
+
+6. peek()
+Returns the first element without removing it. Returns null if the queue is empty.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.peek();
+
+7. size()
+Returns the total number of elements present in the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+q.size();
+
+8. isEmpty()
+Checks whether the queue is empty. Returns true if empty, otherwise false.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.isEmpty();
+
+9. contains()
+Checks whether the specified element is present in the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.contains(20);
+
+10. clear()
+Removes all elements from the queue.
+Queue<Integer> q = new LinkedList<>();
+q.add(10);
+q.add(20);
+q.add(30);
+q.clear();
+
+PROGRAMS:
+
+1.ADD,OFFER,REMOVE,POLL,PEEK,ELEMENT:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+       Scanner sc=new Scanner(System.in);
+       int n=sc.nextInt();
+       Queue<Integer> q = new LinkedList<>();
+       for(int i=0;i<n;i++) q.add(sc.nextInt());
+       q.offer(80);
+       q.offer(70);
+       q.offer(90);
+       System.out.println(q);
+       System.out.println(q.remove());
+       System.out.println(q.poll());
+       System.out.println(q);
+       System.out.println(q.element());
+       System.out.println(q.peek());
+    }
+}
+
+2.SIZE,CONTAINS,CLEAR AND ISEMPTY:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+       Scanner sc=new Scanner(System.in);
+       int n=sc.nextInt();
+       Queue<Integer> q = new LinkedList<>();
+       for(int i=0;i<n;i++) q.add(sc.nextInt());
+       q.offer(80);
+       q.offer(70);
+       q.offer(90);
+       System.out.println(q.size());
+       System.out.println(q.contains(10));
+       System.out.println(q);
+       q.clear();
+       System.out.println(q.isEmpty());
+       System.out.println(q);
+      }
+}
+
+--------------------------------------------------------------------------------------------------------------------------------
