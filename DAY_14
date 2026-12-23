@@ -77,3 +77,45 @@ public class Main {
         System.out.print(fib(count) + " ");
     }
 }
+
+5.POWER OF A GIVEN NUMBER:
+import java.util.*;
+public class Main {
+    static int pow(int n,int m) {
+        if(m==0) return 1;
+        return n*pow(n,m-1);
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+        int o=pow(n,m);
+        System.out.print(o);
+    }
+}
+
+6.FINDING THE MULTIPLICATION OF DIGITS WITH THE GIVEEN NUMBER
+import java.util.*;
+public class Main
+{
+	static int  display(int n) 
+	{
+		if(n==0) 
+		{
+		    return  1;
+		}
+		int res=display(n/10);
+		return(res*(n%10));
+	}
+	public static void main(String[] args) 
+	{
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		System.out.println(display(n));
+	}
+}
+O/P:
+123
+6
+
+7.
