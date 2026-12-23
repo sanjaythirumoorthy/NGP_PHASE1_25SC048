@@ -699,7 +699,7 @@ class Main{
 THREAD:-
 
 
-	A 6hread is a smallest unit of execution inside a process
+	A Thread is a smallest unit of execution inside a process
 
 	A process is a program that is running eg chrome ms word java application
 
