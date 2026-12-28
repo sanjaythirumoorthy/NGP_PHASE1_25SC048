@@ -1,0 +1,48 @@
+LINKEDLIST:
+
+1.import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+       Node n=new Node(d);
+       if(head==null){
+           head=n;
+           tail=n;
+       }
+       else{
+           tail.next=n;
+           tail=n;
+       }
+    }    
+    void display(){
+        if(head==null){
+            System.out.println("Linked list is empty.");
+            return;
+        }
+        else{
+            Node temp=head;
+            while(temp!=null){
+                System.out.print(temp.data+" ");
+                temp=temp.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.display();
+    }
+}
