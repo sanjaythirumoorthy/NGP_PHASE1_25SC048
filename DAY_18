@@ -394,3 +394,115 @@ Enter choice:4
 
 
 2.USING LINKEDLIST:
+import java.util.*;
+
+class Queue {
+
+    class Node {
+        int data;
+        Node next;
+
+        Node(int d) {
+            data = d;
+            next = null;
+        }
+    }
+
+    Node front = null;
+    Node rear = null;
+
+    // Enqueue
+    void enqueue(int d) {
+
+        Node newNode = new Node(d);
+
+        if (rear == null) {
+            front = rear = newNode;
+        } else {
+            rear.next = newNode;
+            rear = newNode;
+        }
+
+        System.out.println("Inserted: " + d);
+    }
+
+    // Dequeue
+    void dequeue() {
+
+        if (front == null) {
+            System.out.println("Queue is Empty");
+            return;
+        }
+
+        System.out.println("Deleted: " + front.data);
+
+        front = front.next;
+
+        if (front == null) {
+            rear = null;
+        }
+    }
+
+    // Display
+    void display() {
+
+        if (front == null) {
+            System.out.println("Queue is Empty");
+            return;
+        }
+
+        Node temp = front;
+
+        while (temp != null) {
+            System.out.print(temp.data + " ");
+            temp = temp.next;
+        }
+
+        System.out.println();
+    }
+}
+
+class Main {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        Queue q = new Queue();
+
+        while (true) {
+
+            System.out.println("\n1. ENQUEUE");
+            System.out.println("2. DEQUEUE");
+            System.out.println("3. DISPLAY");
+            System.out.println("4. EXIT");
+
+            System.out.print("ENTER CHOICE: ");
+            int c = sc.nextInt();
+
+            switch (c) {
+
+                case 1:
+                    System.out.print("Enter Element: ");
+                    int d = sc.nextInt();
+                    q.enqueue(d);
+                    break;
+
+                case 2:
+                    q.dequeue();
+                    break;
+
+                case 3:
+                    q.display();
+                    break;
+
+                case 4:
+                    System.out.println("Exited");
+                    return;
+
+                default:
+                    System.out.println("Invalid Choice");
+            }
+        }
+    }
+}
