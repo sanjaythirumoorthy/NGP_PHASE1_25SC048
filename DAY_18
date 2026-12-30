@@ -226,6 +226,8 @@ Enter choice:4
 4.Display element
 5.Exit
 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 VALID PARANTHESIS:
 import java.util.*;
 class Main{
@@ -265,3 +267,130 @@ class Main{
         else System.out.println("not valid");
     }
 }
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+QUEUE:
+1.USING ARRAY:
+import java.util.*;
+class Queue{
+    int rear,front;
+    int arr[];
+    int n;
+    Queue(int size){
+        this.n=size;
+        arr=new int[n];
+        this.rear=-1;
+        this.front=0;
+    }
+    void enqueue(int d){
+        if(rear==n-1){
+            System.out.println("Queue if full");
+            return;
+        }
+        arr[++rear]=d;
+        System.out.println(arr[rear]+" ");
+    }
+    void dequeue(){
+        if(front>rear){
+            System.out.println("Queue is empty");
+            return;
+        }
+        System.out.println(arr[front++]+" ");
+    }
+    void display(){
+        if(front>rear){
+            System.out.println("Queue is empty");
+            return;
+        }
+        for(int i=front;i<=rear;i++){
+            System.out.print(arr[i]+" ");
+            System.out.println();
+        }
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        Queue q=new Queue(n);
+        while(true){
+            System.out.println("1.add element");
+            System.out.println("2.remove element");
+            System.out.println("3.Display element");
+            System.out.println("4.exit");
+            System.out.print("Enter choice:");
+            int e=sc.nextInt();
+            switch(e){
+                case 1:
+                    System.out.print("Enter Element:");
+                    int d=sc.nextInt();
+                    q.enqueue(d);
+                    break;
+                case 2:
+                    q.dequeue();
+                    break;
+                case 3:
+                    q.display();
+                    break;
+                case 4:
+                    return;
+                default:
+                    System.out.println("Enter correct choice");
+            }
+        }
+	}
+}
+
+O/P:
+5
+1.add element
+2.remove element
+3.Display element
+4.exit
+Enter choice:1
+Enter Element:10
+10 
+1.add element
+2.remove element
+3.Display element
+4.exit
+Enter choice:1
+Enter Element:20
+20 
+1.add element
+2.remove element
+3.Display element
+4.exit
+Enter choice:1
+Enter Element:30
+30 
+1.add element
+2.remove element
+3.Display element
+4.exit
+Enter choice:3
+10 
+20 
+30 
+1.add element
+2.remove element
+3.Display element
+4.exit
+Enter choice:2
+10 
+1.add element
+2.remove element
+3.Display element
+4.exit
+Enter choice:2
+20 
+1.add element
+2.remove element
+3.Display element
+4.exit
+Enter choice:4
+
+
+2.USING LINKEDLIST:
