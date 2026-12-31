@@ -271,6 +271,7 @@ class Main{
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 QUEUE:
+
 1.USING ARRAY:
 import java.util.*;
 class Queue{
@@ -392,97 +393,69 @@ Enter choice:2
 4.exit
 Enter choice:4
 
+-------------------------
 
 2.USING LINKEDLIST:
 import java.util.*;
-
-class Queue {
-
-    class Node {
-        int data;
-        Node next;
-
-        Node(int d) {
-            data = d;
-            next = null;
-        }
-    }
-
-    Node front = null;
-    Node rear = null;
-
-    // Enqueue
-    void enqueue(int d) {
-
-        Node newNode = new Node(d);
-
-        if (rear == null) {
-            front = rear = newNode;
-        } else {
-            rear.next = newNode;
-            rear = newNode;
-        }
-
-        System.out.println("Inserted: " + d);
-    }
-
-    // Dequeue
-    void dequeue() {
-
-        if (front == null) {
-            System.out.println("Queue is Empty");
-            return;
-        }
-
-        System.out.println("Deleted: " + front.data);
-
-        front = front.next;
-
-        if (front == null) {
-            rear = null;
-        }
-    }
-
-    // Display
-    void display() {
-
-        if (front == null) {
-            System.out.println("Queue is Empty");
-            return;
-        }
-
-        Node temp = front;
-
-        while (temp != null) {
-            System.out.print(temp.data + " ");
-            temp = temp.next;
-        }
-
-        System.out.println();
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
     }
 }
-
-class Main {
-
-    public static void main(String[] args) {
-
-        Scanner sc = new Scanner(System.in);
-
-        Queue q = new Queue();
-
-        while (true) {
-
-            System.out.println("\n1. ENQUEUE");
-            System.out.println("2. DEQUEUE");
-            System.out.println("3. DISPLAY");
-            System.out.println("4. EXIT");
-
-            System.out.print("ENTER CHOICE: ");
-            int c = sc.nextInt();
-
-            switch (c) {
-
-                case 1:
+class Queue{
+     Node front,rear;
+     Queue(){
+         front=null;
+         rear=null;
+     }
+    void enqueue(int d){
+        Node n=new Node(d);
+        if(rear==null) front=rear=n;
+        else{
+            rear.next=n;
+            rear=n;
+        }
+        System.out.println(rear.data+" ");
+    }
+    void dequeue(){
+        if(front==null){
+            System.out.println("Queue is Empty.");
+            return;
+        }
+        System.out.println(front.data+" ");
+        front=front.next;
+    }
+    void display(){
+        if(front==null){
+            System.out.println("Queue is Empty.");
+            return;
+        }
+        Node temp=front;
+        System.out.print("Elements are:");
+        while(temp!=null){
+            System.out.print(temp.data+" ");
+            temp=temp.next;
+        }
+        System.out.println();
+    }
+    
+}
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		Queue q=new Queue();
+		while(true){
+		    System.out.println("1.Enqueue");
+		    System.out.println("2.Dequeue");
+		    System.out.println("3.Display");
+		    System.out.println("4.Exit");
+		    int s=sc.nextInt();
+		    switch(s){
+		         case 1:
                     System.out.print("Enter Element: ");
                     int d = sc.nextInt();
                     q.enqueue(d);
@@ -502,7 +475,80 @@ class Main {
 
                 default:
                     System.out.println("Invalid Choice");
-            }
-        }
-    }
+		    }
+		}
+	}
 }
+
+O/P:
+
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+1
+Enter Element: 3
+3 
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+1
+Enter Element: 2
+2 
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+1
+Enter Element: 1
+1 
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+3
+Elements are:3 2 1 
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+2
+3 
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+2
+2 
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+2
+1 
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+
+2
+Queue is Empty.
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+3
+Queue is Empty.
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+3
+Queue is Empty.
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+4
+Exited
